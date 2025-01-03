@@ -4,3 +4,6 @@ Notable documentation and maintenance updates.
 
 ### 2025-01-02
 - Initialized repository structure and documentation.
+
+### 2025-01-03
+- Confirmed dependency setup notes and updated local run instructions.
