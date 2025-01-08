@@ -7,3 +7,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-01-03 (13:53)** - Completed routine hygiene review and updated tracking notes for `docs/usage.md`.
 
 - **2025-01-06 (17:30)** - Documented default behavior and environment assumptions tied to `scripts/cleanup.py`.
+
+- **2025-01-08 (20:50)** - Noted failure-recovery paths and logging behavior around `scripts/sync_env.sh`.
