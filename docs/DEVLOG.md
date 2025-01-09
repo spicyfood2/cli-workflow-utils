@@ -19,3 +19,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-01-09 (20:50)** - Documented default behavior and environment assumptions tied to `config/defaults.yaml`.
 
 - **2025-01-09 (21:21)** - Verified configuration alignment and local environment notes for `scripts/cleanup.py`.
+
+- **2025-01-09 (21:45)** - Noted failure-recovery paths and logging behavior around `scripts/sync_env.sh`.
