@@ -15,3 +15,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-01-09 (12:37)** - Updated component checklist and verified integration boundaries across `cli/parser.py`.
 
 - **2025-01-09 (14:05)** - Recorded baseline runtime checks and potential optimization ideas for `scripts/cleanup.py`.
+
+- **2025-01-09 (20:50)** - Documented default behavior and environment assumptions tied to `config/defaults.yaml`.
