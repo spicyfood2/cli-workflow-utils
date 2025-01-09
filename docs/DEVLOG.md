@@ -11,3 +11,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-01-08 (20:50)** - Noted failure-recovery paths and logging behavior around `scripts/sync_env.sh`.
 
 - **2025-01-08 (21:13)** - Captured interface expectations and dependency notes for `docs/usage.md`.
+
+- **2025-01-09 (12:37)** - Updated component checklist and verified integration boundaries across `cli/parser.py`.
