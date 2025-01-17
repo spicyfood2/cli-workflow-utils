@@ -41,3 +41,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-01-15 (15:00)** - Recorded baseline runtime checks and potential optimization ideas for `config/defaults.yaml`.
 
 - **2025-01-16 (20:27)** - Summarized entry points and local testing steps relevant to `scripts/sync_env.sh`.
+
+- **2025-01-17 (20:04)** - Captured interface expectations and dependency notes for `cli/parser.py`.
