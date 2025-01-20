@@ -47,3 +47,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-01-17 (21:06)** - Summarized entry points and local testing steps relevant to `config/defaults.yaml`.
 
 - **2025-01-17 (21:39)** - Documented default behavior and environment assumptions tied to `cli/parser.py`.
+
+- **2025-01-20 (11:07)** - Updated component checklist and verified integration boundaries across `cli/parser.py`.
