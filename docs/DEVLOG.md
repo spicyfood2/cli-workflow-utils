@@ -51,3 +51,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-01-20 (11:07)** - Updated component checklist and verified integration boundaries across `cli/parser.py`.
 
 - **2025-01-20 (21:03)** - Noted failure-recovery paths and logging behavior around `scripts/cleanup.py`.
+
+- **2025-01-21 (15:18)** - Added setup verification steps and common pitfall notes for `cli/parser.py`.
