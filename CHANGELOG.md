@@ -61,3 +61,6 @@ Notable documentation and maintenance updates.
 
 ### 2025-01-21
 - Updated verification steps and pre-deployment documentation.
+
+### 2025-01-22
+- Verified local build steps and updated documentation pointers.
