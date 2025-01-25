@@ -55,3 +55,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-01-21 (15:18)** - Added setup verification steps and common pitfall notes for `cli/parser.py`.
 
 - **2025-01-22 (10:13)** - Completed routine hygiene review and updated tracking notes for `docs/usage.md`.
+
+- **2025-01-25 (15:23)** - Captured interface expectations and dependency notes for `scripts/cleanup.py`.
