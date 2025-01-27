@@ -61,3 +61,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-01-25 (15:46)** - Recorded baseline runtime checks and potential optimization ideas for `docs/usage.md`.
 
 - **2025-01-27 (10:43)** - Captured interface expectations and dependency notes for `cli/parser.py`.
+
+- **2025-01-27 (11:44)** - Summarized entry points and local testing steps relevant to `scripts/sync_env.sh`.
