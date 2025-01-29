@@ -71,3 +71,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-01-28 (21:06)** - Reviewed `config/defaults.yaml` execution path and noted validation assumptions.
 
 - **2025-01-28 (21:37)** - Recorded baseline runtime checks and potential optimization ideas for `config/defaults.yaml`.
+
+- **2025-01-29 (20:04)** - Summarized entry points and local testing steps relevant to `docs/usage.md`.
