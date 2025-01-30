@@ -75,3 +75,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-01-29 (20:04)** - Summarized entry points and local testing steps relevant to `docs/usage.md`.
 
 - **2025-01-30 (10:39)** - Documented default behavior and environment assumptions tied to `config/defaults.yaml`.
+
+- **2025-01-30 (10:56)** - Captured interface expectations and dependency notes for `scripts/cleanup.py`.
