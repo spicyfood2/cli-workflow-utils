@@ -85,3 +85,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-01-31 (20:19)** - Captured interface expectations and dependency notes for `scripts/cleanup.py`.
 
 - **2025-02-01 (15:56)** - Summarized entry points and local testing steps relevant to `cli/parser.py`.
+
+- **2025-02-04 (20:15)** - Documented default behavior and environment assumptions tied to `scripts/cleanup.py`.
