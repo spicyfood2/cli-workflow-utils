@@ -89,3 +89,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-02-04 (20:15)** - Documented default behavior and environment assumptions tied to `scripts/cleanup.py`.
 
 - **2025-02-05 (20:42)** - Reviewed `scripts/cleanup.py` execution path and noted validation assumptions.
+
+- **2025-02-06 (10:42)** - Verified configuration alignment and local environment notes for `scripts/cleanup.py`.
