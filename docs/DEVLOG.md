@@ -97,3 +97,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-02-06 (11:25)** - Verified configuration alignment and local environment notes for `cli/parser.py`.
 
 - **2025-02-07 (14:16)** - Updated component checklist and verified integration boundaries across `docs/usage.md`.
+
+- **2025-02-07 (14:30)** - Verified configuration alignment and local environment notes for `scripts/cleanup.py`.
