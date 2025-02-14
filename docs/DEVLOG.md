@@ -103,3 +103,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-02-08 (11:39)** - Documented default behavior and environment assumptions tied to `scripts/cleanup.py`.
 
 - **2025-02-08 (11:49)** - Recorded baseline runtime checks and potential optimization ideas for `docs/usage.md`.
+
+- **2025-02-14 (15:14)** - Reviewed `cli/parser.py` execution path and noted validation assumptions.
