@@ -109,3 +109,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-02-14 (15:24)** - Completed routine hygiene review and updated tracking notes for `cli/parser.py`.
 
 - **2025-02-14 (16:49)** - Reviewed `config/defaults.yaml` execution path and noted validation assumptions.
+
+- **2025-02-15 (12:43)** - Added setup verification steps and common pitfall notes for `cli/parser.py`.
