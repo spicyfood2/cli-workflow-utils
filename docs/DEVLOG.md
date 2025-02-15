@@ -113,3 +113,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-02-15 (12:43)** - Added setup verification steps and common pitfall notes for `cli/parser.py`.
 
 - **2025-02-15 (12:52)** - Noted failure-recovery paths and logging behavior around `docs/usage.md`.
+
+- **2025-02-15 (20:59)** - Summarized entry points and local testing steps relevant to `scripts/cleanup.py`.
