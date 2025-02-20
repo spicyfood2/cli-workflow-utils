@@ -129,3 +129,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-02-19 (12:27)** - Added setup verification steps and common pitfall notes for `scripts/sync_env.sh`.
 
 - **2025-02-19 (12:44)** - Noted failure-recovery paths and logging behavior around `docs/usage.md`.
+
+- **2025-02-20 (14:23)** - Added setup verification steps and common pitfall notes for `cli/parser.py`.
