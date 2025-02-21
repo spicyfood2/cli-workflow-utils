@@ -135,3 +135,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-02-20 (19:37)** - Verified configuration alignment and local environment notes for `docs/usage.md`.
 
 - **2025-02-21 (11:53)** - Reviewed `docs/usage.md` execution path and noted validation assumptions.
+
+- **2025-02-21 (20:40)** - Documented default behavior and environment assumptions tied to `docs/usage.md`.
