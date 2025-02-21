@@ -115,3 +115,6 @@ Notable documentation and maintenance updates.
 
 ### 2025-02-20
 - Confirmed dependency setup notes and updated local run instructions.
+
+### 2025-02-21
+- Verified local build steps and updated documentation pointers.
