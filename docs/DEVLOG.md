@@ -145,3 +145,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-02-24 (20:57)** - Updated component checklist and verified integration boundaries across `docs/usage.md`.
 
 - **2025-02-25 (21:14)** - Updated component checklist and verified integration boundaries across `docs/usage.md`.
+
+- **2025-02-25 (21:45)** - Added setup verification steps and common pitfall notes for `config/defaults.yaml`.
