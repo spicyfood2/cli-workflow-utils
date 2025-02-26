@@ -149,3 +149,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-02-25 (21:45)** - Added setup verification steps and common pitfall notes for `config/defaults.yaml`.
 
 - **2025-02-26 (21:13)** - Verified configuration alignment and local environment notes for `config/defaults.yaml`.
+
+- **2025-02-26 (21:22)** - Reviewed `docs/usage.md` execution path and noted validation assumptions.
