@@ -163,3 +163,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-02-28 (11:48)** - Updated component checklist and verified integration boundaries across `scripts/cleanup.py`.
 
 - **2025-02-28 (12:06)** - Summarized entry points and local testing steps relevant to `config/defaults.yaml`.
+
+- **2025-03-03 (20:15)** - Noted failure-recovery paths and logging behavior around `config/defaults.yaml`.
