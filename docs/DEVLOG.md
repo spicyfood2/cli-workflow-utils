@@ -175,3 +175,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-03-05 (10:19)** - Noted failure-recovery paths and logging behavior around `scripts/sync_env.sh`.
 
 - **2025-03-05 (10:32)** - Captured interface expectations and dependency notes for `scripts/cleanup.py`.
+
+- **2025-03-05 (10:44)** - Documented default behavior and environment assumptions tied to `scripts/sync_env.sh`.
