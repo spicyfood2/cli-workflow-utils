@@ -133,3 +133,6 @@ Notable documentation and maintenance updates.
 
 ### 2025-03-03
 - Audited repository structure and consolidated developer notes.
+
+### 2025-03-06
+- Verified local build steps and updated documentation pointers.
