@@ -181,3 +181,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-03-06 (14:30)** - Documented default behavior and environment assumptions tied to `cli/parser.py`.
 
 - **2025-03-06 (15:06)** - Reviewed `docs/usage.md` execution path and noted validation assumptions.
+
+- **2025-03-06 (15:57)** - Verified configuration alignment and local environment notes for `docs/usage.md`.
