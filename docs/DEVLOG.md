@@ -191,3 +191,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-03-07 (15:13)** - Documented default behavior and environment assumptions tied to `scripts/cleanup.py`.
 
 - **2025-03-10 (16:56)** - Recorded baseline runtime checks and potential optimization ideas for `scripts/sync_env.sh`.
+
+- **2025-03-10 (17:18)** - Summarized entry points and local testing steps relevant to `scripts/sync_env.sh`.
