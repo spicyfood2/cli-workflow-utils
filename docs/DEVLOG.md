@@ -199,3 +199,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-03-11 (11:34)** - Documented default behavior and environment assumptions tied to `docs/usage.md`.
 
 - **2025-03-12 (19:48)** - Completed routine hygiene review and updated tracking notes for `docs/usage.md`.
+
+- **2025-03-12 (20:34)** - Captured interface expectations and dependency notes for `scripts/cleanup.py`.
