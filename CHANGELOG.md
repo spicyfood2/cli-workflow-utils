@@ -142,3 +142,6 @@ Notable documentation and maintenance updates.
 
 ### 2025-03-08
 - Consolidated recent design observations and module references.
+
+### 2025-03-12
+- Confirmed dependency setup notes and updated local run instructions.
