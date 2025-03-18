@@ -209,3 +209,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-03-14 (20:56)** - Added setup verification steps and common pitfall notes for `config/defaults.yaml`.
 
 - **2025-03-14 (21:26)** - Documented default behavior and environment assumptions tied to `scripts/sync_env.sh`.
+
+- **2025-03-18 (17:19)** - Verified configuration alignment and local environment notes for `docs/usage.md`.
