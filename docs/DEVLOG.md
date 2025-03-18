@@ -211,3 +211,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-03-14 (21:26)** - Documented default behavior and environment assumptions tied to `scripts/sync_env.sh`.
 
 - **2025-03-18 (17:19)** - Verified configuration alignment and local environment notes for `docs/usage.md`.
+
+- **2025-03-18 (17:43)** - Summarized entry points and local testing steps relevant to `cli/parser.py`.
