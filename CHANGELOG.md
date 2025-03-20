@@ -151,3 +151,6 @@ Notable documentation and maintenance updates.
 
 ### 2025-03-19
 - Consolidated recent design observations and module references.
+
+### 2025-03-20
+- Verified local build steps and updated documentation pointers.
