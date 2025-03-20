@@ -219,3 +219,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-03-19 (11:08)** - Completed routine hygiene review and updated tracking notes for `scripts/cleanup.py`.
 
 - **2025-03-20 (11:40)** - Completed routine hygiene review and updated tracking notes for `docs/usage.md`.
+
+- **2025-03-20 (11:56)** - Reviewed `cli/parser.py` execution path and noted validation assumptions.
