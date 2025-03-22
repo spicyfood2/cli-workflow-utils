@@ -166,3 +166,6 @@ Notable documentation and maintenance updates.
 
 ### 2025-03-22
 - Logged completed milestone items and refreshed upcoming tasks.
+
+### 2025-03-22
+- Confirmed dependency setup notes and updated local run instructions.
