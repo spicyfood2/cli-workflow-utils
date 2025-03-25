@@ -225,3 +225,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-03-21 (20:57)** - Captured interface expectations and dependency notes for `config/defaults.yaml`.
 
 - **2025-03-22 (21:00)** - Added setup verification steps and common pitfall notes for `scripts/sync_env.sh`.
+
+- **2025-03-25 (16:03)** - Documented default behavior and environment assumptions tied to `config/defaults.yaml`.
