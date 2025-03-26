@@ -229,3 +229,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-03-25 (16:03)** - Documented default behavior and environment assumptions tied to `config/defaults.yaml`.
 
 - **2025-03-26 (17:07)** - Documented default behavior and environment assumptions tied to `scripts/sync_env.sh`.
+
+- **2025-03-26 (17:22)** - Completed routine hygiene review and updated tracking notes for `scripts/cleanup.py`.
