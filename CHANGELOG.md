@@ -172,3 +172,6 @@ Notable documentation and maintenance updates.
 
 ### 2025-03-26
 - Audited repository structure and consolidated developer notes.
+
+### 2025-03-30
+- Confirmed dependency setup notes and updated local run instructions.
