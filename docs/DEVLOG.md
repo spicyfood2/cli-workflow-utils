@@ -249,3 +249,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-04-10 (12:40)** - Verified configuration alignment and local environment notes for `scripts/cleanup.py`.
 
 - **2025-04-10 (13:06)** - Captured interface expectations and dependency notes for `cli/parser.py`.
+
+- **2025-04-10 (13:34)** - Summarized entry points and local testing steps relevant to `docs/usage.md`.
