@@ -178,3 +178,6 @@ Notable documentation and maintenance updates.
 
 ### 2025-04-08
 - Updated verification steps and pre-deployment documentation.
+
+### 2025-04-10
+- Verified local build steps and updated documentation pointers.
