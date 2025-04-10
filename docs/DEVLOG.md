@@ -243,3 +243,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-04-10 (10:58)** - Verified configuration alignment and local environment notes for `docs/usage.md`.
 
 - **2025-04-10 (11:45)** - Verified configuration alignment and local environment notes for `scripts/sync_env.sh`.
+
+- **2025-04-10 (12:17)** - Completed routine hygiene review and updated tracking notes for `docs/usage.md`.
