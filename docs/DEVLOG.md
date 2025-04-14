@@ -253,3 +253,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-04-10 (13:34)** - Summarized entry points and local testing steps relevant to `docs/usage.md`.
 
 - **2025-04-14 (15:09)** - Updated component checklist and verified integration boundaries across `scripts/sync_env.sh`.
+
+- **2025-04-14 (15:22)** - Reviewed `docs/usage.md` execution path and noted validation assumptions.
