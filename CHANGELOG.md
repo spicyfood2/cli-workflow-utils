@@ -184,3 +184,6 @@ Notable documentation and maintenance updates.
 
 ### 2025-04-11
 - Updated verification steps and pre-deployment documentation.
+
+### 2025-04-15
+- Confirmed dependency setup notes and updated local run instructions.
