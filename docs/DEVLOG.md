@@ -259,3 +259,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-04-15 (20:51)** - Completed routine hygiene review and updated tracking notes for `config/defaults.yaml`.
 
 - **2025-04-16 (14:40)** - Verified configuration alignment and local environment notes for `scripts/sync_env.sh`.
+
+- **2025-04-16 (15:06)** - Noted failure-recovery paths and logging behavior around `cli/parser.py`.
