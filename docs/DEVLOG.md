@@ -261,3 +261,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-04-16 (14:40)** - Verified configuration alignment and local environment notes for `scripts/sync_env.sh`.
 
 - **2025-04-16 (15:06)** - Noted failure-recovery paths and logging behavior around `cli/parser.py`.
+
+- **2025-04-17 (23:04)** - Captured interface expectations and dependency notes for `scripts/sync_env.sh`.
