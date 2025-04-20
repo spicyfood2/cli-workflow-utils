@@ -265,3 +265,5 @@ Ongoing engineering notes, architecture decisions, and maintenance checks.
 - **2025-04-17 (23:04)** - Captured interface expectations and dependency notes for `scripts/sync_env.sh`.
 
 - **2025-04-18 (10:21)** - Recorded baseline runtime checks and potential optimization ideas for `cli/parser.py`.
+
+- **2025-04-20 (11:49)** - Reviewed `scripts/cleanup.py` execution path and noted validation assumptions.
